@@ -1,0 +1,13 @@
+{
+  "name": "cyberstackresearch",
+  "displayName": "Cyber Stack Research",
+  "version": "1.1.0",
+  "description": "Sourced records on security software from Cyber Stack Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for a vulnerability policy.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://cyberstackresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://cyberstackresearch.com/privacy/"
+}

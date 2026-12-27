@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cyberstackresearch": {
+      "type": "http",
+      "url": "https://cyberstackresearch.com/mcp"
+    }
+  }
+}
